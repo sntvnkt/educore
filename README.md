@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # EduCore
 
 Bulgarian education directory built with Next.js and SQLite.
